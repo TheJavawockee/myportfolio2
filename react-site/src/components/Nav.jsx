@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const links = [['Home', '#home'], ['Projects', '#projects'], ['Games', '#games'], ['Gallery', '#gallery'], ['About', '#about']]
+const links = [['Home', '/'], ['Projects', '/#projects'], ['Games', '/#games'], ['Gallery', '/#gallery'], ['About', '/#about'], ['Store orders', '/order.html']]
 
 export default function Nav() {
   const [open, setOpen] = useState(false)

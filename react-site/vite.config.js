@@ -10,7 +10,7 @@ export default defineConfig({
     emptyOutDir: true,
     copyPublicDir: true,
     rollupOptions: {
-      input: 'index.html',
+      input: ['index.html', 'order.html'],
     },
   },
   server: { port: 5173 }
