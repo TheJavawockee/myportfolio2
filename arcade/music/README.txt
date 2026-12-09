@@ -1,1 +1,1 @@
-Put your legally owned MP3 tracks in this folder. The starter playlist looks for first-sunday.mp3 here; update ../tracks.json to match your filenames.
+Place your coin-screen MP3 in this folder named arcade-attract.mp3. The arcade intro plays it from this exact path, then pauses when a player inserts a coin. Other selectable songs can be added using ../tracks.json.
