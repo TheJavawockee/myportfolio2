@@ -1,9 +1,3 @@
-import React from 'react'
-
-export default function Footer(){
-  return (
-    <footer className="site-footer">
-      <div className="container">&copy; 2026 The Javawockee — Built with React</div>
-    </footer>
-  )
+export default function Footer() {
+  return <footer className="site-footer"><a className="footer-brand" href="#home">THE JAVAWOCKEE<span>.</span></a><p>Games, creativity, and the joy of figuring it out.</p><span className="footer-copy">© {new Date().getFullYear()} THE JAVAWOCKEE</span></footer>
 }

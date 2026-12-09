@@ -1,20 +1,15 @@
-import React from 'react'
+import { useState } from 'react'
 
-export default function Nav(){
-  return (
-    <header className="nav-wrap">
-      <div className="container">
-        <div className="brand">The Javawockee</div>
-        <nav>
-          <ul className="nav">
-            <li><a href="../index.html">Home</a></li>
-            <li><a href="../about.html">About</a></li>
-            <li><a href="../gallery.html">Gallery</a></li>
-            <li><a href="../games.html">Games</a></li>
-            <li><a href="../contact.html">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-  )
+const links = [['Home', '#home'], ['Projects', '#projects'], ['Games', '#games'], ['Gallery', '#gallery'], ['About', '#about']]
+
+export default function Nav() {
+  const [open, setOpen] = useState(false)
+
+  return <header className="nav-wrap">
+    <div className="nav-bar">
+      <a className="brand" href="#home" onClick={() => setOpen(false)} aria-label="The Javawockee home"><span className="brand-mark">J<span>.</span></span><span className="brand-name">THE <strong>JAVAWOCKEE</strong></span></a>
+      <button className="nav-toggle" type="button" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen(!open)}><span /><span /><span /></button>
+      <nav className={`nav${open ? ' open' : ''}`} id="site-nav" aria-label="Main navigation">{links.map(([name, href]) => <a href={href} key={name} onClick={() => setOpen(false)}>{name}</a>)}<a className="nav-contact" href="#feedback" onClick={() => setOpen(false)}>Say hello <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
 }

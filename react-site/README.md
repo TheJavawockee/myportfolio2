@@ -1,22 +1,25 @@
-# The Javawockee — React Scaffold
+# The Javawockee React site
 
-This folder contains a minimal Vite + React scaffold with Framer Motion for animations.
+The React version of the portfolio homepage. It uses Vite and keeps the existing images, audio, and standalone mini-games in the parent `MyWebsite` folder.
 
-Quick start
+## Run locally
 
-1. Open a terminal in `react-site`
-2. Install dependencies:
+From this folder, run:
 
 ```bash
 npm install
-```
-
-3. Run the dev server:
-
-```bash
 npm run dev
 ```
 
-Notes
-- This is a starting point. You can migrate content from the root HTML pages into React routes/components.
-- To use the React plugin for Vite, dependencies include `@vitejs/plugin-react` (already listed in `package.json`).
+Open the local address printed by Vite. Node.js and npm are required.
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+The built site is written to `dist`. Vite copies the files from the parent website folder into the build output so image, music, and mini-game links continue to work after deployment. Deploy the contents of `dist` as the site root.
+
+The feedback panel is an honest placeholder until a form service or contact address is configured. Music starts only after the visitor presses Play.
